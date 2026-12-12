@@ -1,6 +1,6 @@
 module stressed
 
-go 1.23.4
+go 1.25
 
 require (
 	github.com/google/uuid v1.6.0
@@ -9,6 +9,6 @@ require (
 
 require (
 	github.com/andybalholm/brotli v1.1.1 // indirect
-	github.com/klauspost/compress v1.17.11 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 )
